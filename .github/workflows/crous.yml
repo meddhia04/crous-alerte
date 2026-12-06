@@ -20,7 +20,7 @@ jobs:
       - run: |
           pip install playwright
           python -m playwright install --with-deps chrome
-      - run: python crous_once.py
+      - run: python crous_alerte.py
         env:
           URL: ${{ secrets.URL }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
